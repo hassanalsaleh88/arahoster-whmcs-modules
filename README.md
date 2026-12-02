@@ -57,7 +57,7 @@ One design choice worth knowing: if your licence expires, enforcement switches o
 
 **Licence:** monthly or yearly per WHMCS installation. The identity provider bills its own fees.
 **Needs:** WHMCS 8.9 to 9.0.x, PHP 8.1+.
-**Read more:** [product page](https://arahoster.com/marketplace/ekyc-guard) · [WHMCS Marketplace](https://marketplace.whmcs.com/product/8774-ekyc-guard-identity-verification-fraud-prevention-for-whmcs) · [installation guide](https://me.arahoster.com/knowledgebase/5047/eKYC-Guard-for-WHMCS--Installation-Setup-and-How-It-Works.html)
+**Read more:** [product page](https://arahoster.com/marketplace/ekyc-guard) · [KYC guide for hosting companies](https://arahoster.com/blog/kyc-identity-verification-for-hosting-companies) · [WHMCS Marketplace](https://marketplace.whmcs.com/product/8774-ekyc-guard-identity-verification-fraud-prevention-for-whmcs) · [installation guide](https://me.arahoster.com/knowledgebase/5047/eKYC-Guard-for-WHMCS--Installation-Setup-and-How-It-Works.html)
 
 ### Reseller Suite for WHMCS
 
@@ -140,9 +140,10 @@ Finished static websites for businesses, freelancers and agencies that don't wan
 
 Everything is bought and licensed from one client area: [me.arahoster.com](https://me.arahoster.com). Support is by [ticket](https://me.arahoster.com/submitticket.php), in Arabic and English. Guides and changelogs live in the [knowledgebase](https://me.arahoster.com/knowledgebase/4980/Arahoster-Marketplace), and our developer profile is on the [WHMCS Marketplace](https://marketplace.whmcs.com/group/Arahoster).
 
-Choosing between modules for the first time? We wrote two longer guides:
+Choosing between modules for the first time? We wrote three longer guides:
 
 - [Best WHMCS modules for hosting companies](https://arahoster.com/blog/best-whmcs-modules-for-hosting-companies)
 - [How to choose a WHMCS theme](https://arahoster.com/blog/how-to-choose-a-whmcs-theme)
+- [KYC for hosting companies: verify customers before you provision](https://arahoster.com/blog/kyc-identity-verification-for-hosting-companies)
 
 WHMCS is a trademark of WHMCS Limited. AraHoster's products are independent and are not affiliated with or endorsed by WHMCS Limited.
